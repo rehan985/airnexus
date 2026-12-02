@@ -2,7 +2,6 @@ import React from 'react'
 import './About.css'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet'
-import { data } from './team'
 
 export default function About() {
     return (

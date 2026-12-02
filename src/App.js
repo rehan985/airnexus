@@ -7,7 +7,6 @@ import NotFound from './pages/NotFound/NotFound';
 import React from 'react';
 import ScrollToTop from './components/ScrollToTop/ScrollToTop';
 import Contact from './pages/Contact/Contact';
-import Ambassadors from './pages/Ambassadors/Ambassadors';
 import Header from './components/Header/Header';
 import Footer from './components/Footer/Footer';
 import EventsPage from './pages/EventPage/EventsPage';

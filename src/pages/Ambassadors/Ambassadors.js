@@ -54,11 +54,11 @@ function InstructorCard({ name, linkedin, title, imgSrc, whatsapp }) {
           </a> */}
         </div>
         <h4 className="text-center text-purple mt-4">
-          <a // href={linkedin}
+          <span // href={linkedin}
             className="text-purple fw-bold"
           >
             {name}
-          </a>
+          </span>
         </h4>
         <h6 className="text-blue mt-2 text-center"> {title}</h6>
         {/* for whatsapp icon and yes it is junky code */}

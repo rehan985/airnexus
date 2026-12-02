@@ -35,7 +35,7 @@ export default function Footer() {
                                     <img src="/images/linkedin.png" width="23px" alt="linkedin" />
                                 </a>
                                 <a
-                                    href=""
+                                    href="#!"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                 >

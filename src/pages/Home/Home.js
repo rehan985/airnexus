@@ -1,6 +1,5 @@
 import React, { useEffect } from 'react';
 import ContactBanner from '../../components/ContactBanner/ContactBanner';
-import StatCards from '../../components/StatCards/StatCards';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { Link } from 'react-router-dom';

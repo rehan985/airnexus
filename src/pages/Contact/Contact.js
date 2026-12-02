@@ -1,7 +1,6 @@
-import React , { useState } from 'react'
+import React from 'react'
 import './Contact.css'
-import axios from 'axios'
-import { ToastContainer, toast } from 'react-toastify';
+import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import {Helmet} from "react-helmet";
 
@@ -102,7 +101,7 @@ export default function Contact() {
         theme="light"
         />               
         <section className="map-wrapper   pt-0">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2346.738461527261!2d73.0247101565309!3d33.71439904409346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbe5971d24355%3A0xbbcc1c9edf200ce!2sAir%20University%2C%20E-9%2F4%20E-9%2C%20Islamabad%2C%20Islamabad%20Capital%20Territory%2044000%2C%20Pakistan!5e0!3m2!1sen!2s!4v1705526806138!5m2!1sen!2s" width="100%" height="550" allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
+            <iframe title="Air University location map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2346.738461527261!2d73.0247101565309!3d33.71439904409346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbe5971d24355%3A0xbbcc1c9edf200ce!2sAir%20University%2C%20E-9%2F4%20E-9%2C%20Islamabad%2C%20Islamabad%20Capital%20Territory%2044000%2C%20Pakistan!5e0!3m2!1sen!2s!4v1705526806138!5m2!1sen!2s" width="100%" height="550" allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
         </section>
 
     </div>
